@@ -15,6 +15,7 @@ Dju de la va, ReDark Technology
 FANGO, LZ Team, SUNJY, Max冰焰, Zero_Lune89, ReDark Technology, Quardium, 幻影の刄
 
 
+## **Languages**
 
 | **Translators** | **Language** |
 | :-: | :-: |
