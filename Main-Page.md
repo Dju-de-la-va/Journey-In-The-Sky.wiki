@@ -5,4 +5,5 @@ Journey In The Sky its Dancing Line Fanmade Game, developed by JITS Studio. Expl
 Journey In The Sky includes 30 levels. All of them have their own story, and with each level reaches difficulty.
 
 ↓ Game Icon ↓
-![1 0 9](https://github.com/user-attachments/assets/b0664c89-df93-442a-90c7-41774ae8e5eb)
+
+![V1 0 9](https://github.com/user-attachments/assets/264593c8-62ec-445c-861d-e1ca61ddf78c)
