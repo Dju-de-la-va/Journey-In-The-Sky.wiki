@@ -1,30 +1,42 @@
-Project leaders
+## **Project leaders**
 
-Dju de la va,  ttt,  Tatajuo,  BirdLine
-
-
-UI Designer
-
-Dju de la va, ReDark Technology
+Dju de la va
+ttt
+Tatajuo
+BirdLine
 
 
-Technical Support
 
-FANGO, LZ Team,  SUNJY,  Max冰焰,  Zero_Lune89, ReDark Technology
+## **UI Designer**
+
+Dju de la va
+ReDark Technology
 
 
-Translators
 
-Dju de la va [Ukrainian],
+## **Technical Support**
 
-ttt [German],
+FANGO
+LZ Team
+SUNJY
+Max冰焰
+Zero_Lune89
+ReDark Technology
+Quardium
+幻影の刄
 
-ReDark Technology & Quardium [Indonesian],
 
-裴豐富 & TVN [Vietnamese],
 
-Marios1Gr [Greek],
+| **Translators** | **Language** |
+| :-: | :-: |
+| Dju de la va | Ukrainian 🇺🇦 |
+| ttt | German 🇩🇪 |
+| ReDark Technology & Quardium | Indonesian 🇮🇩 |
+| 裴豐富 & TVN | Vietnamese 🇻🇳 |
+| Marios1Gr | Greek 🇬🇷 |
+| 鸢烨P_LTY & 杨哥我来了_Official | Chinese Simplified 🇨🇳 |
+JimTsai & Max冰焰 & 杨哥我来了_Official | Chinese Traditional 🇨🇳 |
+***
 
-鸢烨P_LTY & 杨哥我来了_Official [Chinese Simplified],
-
-JimTsai & Max冰焰 & 杨哥我来了_Official [Chinese Traditional]
+***
+``````
