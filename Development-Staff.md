@@ -1,23 +1,23 @@
-## **Project leaders**
+## Project leaders
 
 Dju de la va, ttt, Tatajuo, BirdLine
 
 
 
-## **UI Designer**
+## UI Designer
 
 Dju de la va, ReDark Technology
 
 
 
-## **Technical Support**
+## Technical Support
 
 FANGO, LZ Team, SUNJY, Max冰焰, Zero_Lune89, ReDark Technology, Quardium, 幻影の刄
 
 
-## **Languages**
+## Languages
 
-| **Translators** | **Language** |
+| ****Translators**** | ****Language**** |
 | :-: | :-: |
 | Dju de la va | Ukrainian 🇺🇦 |
 | ttt | German 🇩🇪 |
