@@ -8,7 +8,7 @@
 | 6 | Winter Of Doubt | Dju de la va | [Through The Fog] Boombit Games - Winter Of Doubt |
 | 7 | Sunrise | Dju de la va | Pedar B. Helland - Always |
 | 8 | Cloud | NtyElias & GP0108 | [Rolling Sky] Cheetah Mobile Games - 云 |
-| 9 | Discord Community | theo5970 - The Challenge |
+| 9 | Discord Community | NtyElias & GP0108 | theo5970 - The Challenge |
 | 10 | Arctic | ttt & Dju de la va | ttt - The Arctic feat. Tatajuo |
 | 11 | Lake Of Opportunity | Dju de la va | [Through The Fog] Boombit Games - Lake Of Opportunity |
 | 12 | Anniversary | ttt & Dju de la va | ttt - Faster Remix |
