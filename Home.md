@@ -1,1 +1,1 @@
-Welcome to the Journey-In-The-Sky wiki!
+Welcome to the Journey In The Sky Wiki!
