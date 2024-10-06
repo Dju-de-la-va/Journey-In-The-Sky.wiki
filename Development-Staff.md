@@ -1,6 +1,10 @@
-## Project leaders
+## Programmers
 
-Dju de la va, ttt, Tatajuo, BirdLine
+Dju de la va, Marios1Gr
+
+## Main Levels Creators
+
+Dju de la va, ttt, Tatajuo, BirdLine, NtyElias
 
 
 
