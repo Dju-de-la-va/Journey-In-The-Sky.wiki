@@ -16,7 +16,7 @@ Dju de la va, ReDark Technology
 
 ## Technical Support
 
-FANGO, LZ Team, SUNJY, Max冰焰, Zero_Lune89, ReDark Technology, Quardium, 幻影の刄
+FANGO, LZ Team, Peace Studio, Max冰焰, Zero_Lune89, ReDark Technology, Quardium, 幻影の刄
 
 
 ## Languages
