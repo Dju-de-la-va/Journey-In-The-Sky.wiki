@@ -20,6 +20,10 @@ FANGO, LZ Team, Peace Studio, Max冰焰, Zero_Lune89, ReDark Technology, Quardiu
 
 
 
+## Partners
+
+Lwtiky Studio
+
 ## Languages
 
 | ****Translators**** | ****Language**** |
