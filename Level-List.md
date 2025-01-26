@@ -1,36 +1,37 @@
-| ****Level Number**** | ****Level Name**** | ****Level Author**** | ****Level Soundtrack**** |
+| ****Level Number**** | ****Level Name**** | ****Level Author**** | ****Level Soundtrack**** | ****Price (Gems)**** |
 | :-: | :-: | :-: | :-: |
-| 1  | Starting | Dju de la va | [Dancing Line] Lukasz Michalski - The Beginning |
-| 2  | The Beginning (Old) | Dju de la va | [Dancing Line] Lukasz Michalski - The Beginning |
-| 3  | Harmony | Assassin | Nicky Romero & Stadiumx - Harmony (Original Mix) |
-| 4  | Nostalgia | NtyElias & GP0108 | Eric Matyas - Our Mountain 003 |
-| 5  | Moment Of Peace | Dju de la va | Olafur Arnalds - This Place Is A Shelter |
-| 6  | Eutopia | 鸢烨P_LTY | Yoohsic Roomz / Yooh - Eutopia |
-| 7  | Winter Of Doubt | Dju de la va | [Through The Fog] Boombit Games - Winter Of Doubt |
-| 8  | Sunrise | Dju de la va | Pedar B. Helland - Always |
-| 9  | The North | Tatajuo & BirdLine | BrunuhVille - Song of the North |
-| 10  | Cloud | NtyElias & GP0108 | [Rolling Sky] Cheetah Mobile Games - 云 |
-| 11  | Discord Community | NtyElias & GP0108 | theo5970 - The Challenge |
-| 12 | Lake Of Opportunity | Dju de la va | [Through The Fog] Boombit Games - Lake Of Opportunity |
-| 13 | Environment | 舞线Faded & Lwtiky Studio & Dju de la va | ttt - The Arctic feat. Tatajuo |
-| 14 | The End Remix | 蓝焰TheBlueFire & 苿 & FIRE CLOUD STUDIOS | TDX特仑苏 - The End (Remix) |
-| 15 | Land Of The Love | Dju de la va | Gibran Alcocer - Idea 10 |
-| 16 | Escaping The Ruins | 羽焰晨星 & 随风prodis | Gareth Cocker - Escaping The Ruins |
-| 17 | Twilight Journey | 苿 | 是沐晴呢 - 夜晚的宁静 |
-| 18 | I Took A Pill In Ibiza | Dju de la va | Mike Posner - I Took A Pill In Ibiza (Seeb Remix) |
-| 19 | Morning Light | Ariseform & Dju de la va | Tobu - Mesmerize |
-| 20 | Arctic | ttt & Dju de la va | ttt - The Arctic feat. Tatajuo |
-| 21 | Anniversary | ttt & Dju de la va | ttt - Faster Remix |
-| 22 | Detroit - The OPENING | Max冰焰 & Dju de la va | Detroit: Become Human - Opening Theme |
-| 23 | World | 裴豐富 & Dju de la va | 灵空GTech - 皇家萌卫 纯音乐 |
-| 24 | Rain II | Dju de la va | Brian Crain - Rain |
-| 25 | Earth Vein | Tatajuo | Mark Petrie - Premonition |
-| 26 | Cosmos | ttt | [Dancing Ball World] Cheetah Mobile Games - Cosmos |
-| 27 | The Destroyed City | Dju de la va | Dirk Reichardt - When The Light Comes |
-| 28 | Visions Of Tragedy | Dju de la va | Luca Francini - Cinematic Tension Builder |
-| 29 | Rainy Garden | Tatajuo | Tatajuo - 雨中花园 |
-| 30 | Samurai | NtyElias & Dju de la va | [Dancing Line] Cheetah Mobile Games - The Samurai |
-| 31 | Tranquil Settlement | Dju de la va | [Through The Fog] Boombit Games - Tranquil Settlement |
-| 32 | Trip Of The Dream | Tatajuo & BirdLine & Dju de la va | 吳金黛 Judu Wu - 最近的天堂 The Nearest Heaven |
-| 33 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica |
-| 34 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon |
+| 1  | Starting | Dju de la va | [Dancing Line] Lukasz Michalski - The Beginning | Free |
+| 2  | The Beginning (Old) | Dju de la va | [Dancing Line] Lukasz Michalski - The Beginning | Free |
+| 3  | Harmony | Assassin | Nicky Romero & Stadiumx - Harmony (Original Mix) | 300 |
+| 4  | Nostalgia | NtyElias & GP0108 | Eric Matyas - Our Mountain 003 | 300 |
+| 5  | Moment Of Peace | Dju de la va | Olafur Arnalds - This Place Is A Shelter | 300 |
+| 6  | Eutopia | 鸢烨P_LTY | Yoohsic Roomz / Yooh - Eutopia | 300 |
+| 7  | Winter Of Doubt | Dju de la va | [Through The Fog] Boombit Games - Winter Of Doubt | 300 |
+| 8  | Sunrise | Dju de la va | Pedar B. Helland - Always | 300 |
+| 9  | The North | Tatajuo & BirdLine | BrunuhVille - Song of the North | 550 |
+| 10  | Cloud | NtyElias & GP0108 | [Rolling Sky] Cheetah Mobile Games - 云 | 550 |
+| 11  | Discord Community | NtyElias & GP0108 | theo5970 - The Challenge | 550 |
+| 12 | Lake Of Opportunity | Dju de la va | [Through The Fog] Boombit Games - Lake Of Opportunity | 550 |
+| 13 | Environment | 舞线Faded & Lwtiky Studio & Dju de la va | ttt - The Arctic feat. Tatajuo | 550 |
+| 14 | The End Remix | 蓝焰TheBlueFire & 苿 & FIRE CLOUD STUDIOS | TDX特仑苏 - The End (Remix) | 550 |
+| 15 | Land Of The Love | Dju de la va | Gibran Alcocer - Idea 10 | 550 |
+| 16 | Escaping The Ruins | 羽焰晨星 & 随风prodis | Gareth Cocker - Escaping The Ruins | 550 |
+| 17 | I Took A Pill In Ibiza | Dju de la va | Mike Posner - I Took A Pill In Ibiza (Seeb Remix) | 2000 |
+| 18 | Twilight Journey | 苿 | 是沐晴呢 - 夜晚的宁静 | 750 |
+| 19 | Morning Light | Ariseform & Dju de la va | Tobu - Mesmerize | 750 |
+| 20 | Arctic | ttt & Dju de la va | ttt - The Arctic feat. Tatajuo | 750 |
+| 21 | Anniversary | ttt & Dju de la va | ttt - Faster Remix | 750 |
+| 22 | Detroit - The OPENING | Max冰焰 & Dju de la va | Detroit: Become Human - Opening Theme | 750 |
+| 23 | World | 裴豐富 & Dju de la va | 灵空GTech - 皇家萌卫 纯音乐 | 750 |
+| 24 | Rain II | Dju de la va | Brian Crain - Rain | 750 |
+| 25 | Earth Vein | Tatajuo | Mark Petrie - Premonition | 1000 |
+| 26 | Cosmos | ttt | [Dancing Ball World] Cheetah Mobile Games - Cosmos | 1000 |
+| 27 | Celestial Fantasy | Zero_Lune89 & NyanCat & 我叫狗东溪 | Ascetic - Loving But Lonely (Martian Remix) | 2000 |
+| 28 | The Destroyed City | Dju de la va | Dirk Reichardt - When The Light Comes | 1000 |
+| 29 | Visions Of Tragedy | Dju de la va | Luca Francini - Cinematic Tension Builder | 1000 |
+| 30 | Rainy Garden | Tatajuo | Tatajuo - 雨中花园 | 1000 |
+| 31 | Samurai | NtyElias & Dju de la va | [Dancing Line] Cheetah Mobile Games - The Samurai | 1000 |
+| 32 | Tranquil Settlement | Dju de la va | [Through The Fog] Boombit Games - Tranquil Settlement | 1000 |
+| 33 | Trip Of The Dream | Tatajuo & BirdLine & Dju de la va | 吳金黛 Judu Wu - 最近的天堂 The Nearest Heaven | 1000 |
+| 34 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | 2000 |
+| 35 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Free |
