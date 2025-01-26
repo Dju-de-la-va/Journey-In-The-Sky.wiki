@@ -1,5 +1,5 @@
 | ****Level Number**** | ****Level Name**** | ****Level Author**** | ****Level Soundtrack**** | ****Price (Gems)**** |
-| :-: | :-: | :-: | :-: |
+| :-: | :-: | :-: | :-: | :-: |
 | 1  | Starting | Dju de la va | [Dancing Line] Lukasz Michalski - The Beginning | Free |
 | 2  | The Beginning (Old) | Dju de la va | [Dancing Line] Lukasz Michalski - The Beginning | Free |
 | 3  | Harmony | Assassin | Nicky Romero & Stadiumx - Harmony (Original Mix) | 300 |
