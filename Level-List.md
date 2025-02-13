@@ -26,12 +26,13 @@
 | 24 | Rain II | Dju de la va | Brian Crain - Rain | 750 |
 | 25 | Earth Vein | Tatajuo | Mark Petrie - Premonition | 1000 |
 | 26 | Cosmos | ttt | [Dancing Ball World] Cheetah Mobile Games - Cosmos | 1000 |
-| 27 | Celestial Fantasy | Zero_Lune89 & NyanCat & 我叫狗东溪 | Ascetic - Loving But Lonely (Martian Remix) | 2000 |
+| 27 | Celestial Fantasy | Zero_Lune89 & NyanCat & 我叫狗东溪 | Ascetic - Loving But Lonely (Martian Remix) | 1000 |
 | 28 | The Destroyed City | Dju de la va | Dirk Reichardt - When The Light Comes | 1000 |
 | 29 | Visions Of Tragedy | Dju de la va | Luca Francini - Cinematic Tension Builder | 1000 |
 | 30 | Rainy Garden | Tatajuo | Tatajuo - 雨中花园 | 1000 |
 | 31 | Samurai | NtyElias & Dju de la va | [Dancing Line] Cheetah Mobile Games - The Samurai | 1000 |
 | 32 | Tranquil Settlement | Dju de la va | [Through The Fog] Boombit Games - Tranquil Settlement | 1000 |
 | 33 | Trip Of The Dream | Tatajuo & BirdLine & Dju de la va | 吳金黛 Judu Wu - 最近的天堂 The Nearest Heaven | 1000 |
-| 34 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | 2000 |
-| 35 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Free |
+| 34 | Fantasy · Dream | Ariseform | satella - Reverie | 2000 |
+| 35 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | 2000 |
+| 36 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Free |
