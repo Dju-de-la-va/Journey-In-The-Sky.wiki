@@ -33,7 +33,7 @@ Lwtiky Studio, Wandering Studio
 | Dju de la va | Ukrainian 🇺🇦 |
 | ttt | German 🇩🇪 |
 | ReDark Technology & Quardium | Indonesian 🇮🇩 |
-| 裴豐富 & TVN & TopFinger | Vietnamese 🇻🇳 |
+| 裴豐富 & TVN & TopFinger & SplashTree1015 | Vietnamese 🇻🇳 |
 | Marios1Gr | Greek 🇬🇷 |
 | 鸢烨P_LTY & 杨哥我来了_Official | Chinese Simplified 🇨🇳 |
 JimTsai & Max冰焰 & 杨哥我来了_Official | Chinese Traditional 🇨🇳 |
