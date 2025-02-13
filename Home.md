@@ -14,7 +14,7 @@ Journey In The Sky includes 36 levels. All of them have their own story, and wit
 
 First version: V1.0.0 4th September 2022 (04.09.2022)
 
-Latest version: v1.1.2 16th February 2025 (16.2.2025)
+Latest version: v1.1.2 16th February 2025 (16.02.2025)
 
 ## Follow Us
 
