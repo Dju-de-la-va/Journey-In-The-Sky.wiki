@@ -20,7 +20,6 @@ Dju de la va, ReDark Technology
 
 FANGO, LZ Team, Peace Studio, Max冰焰, Zero_Lune89, ReDark Technology, Quardium, TeddyJi, 幻影の刄
 
-![V1 1 2](https://github.com/user-attachments/assets/7d404dc8-4490-44f4-ba65-c897c16b52fb)
 
 
 ## Partners
