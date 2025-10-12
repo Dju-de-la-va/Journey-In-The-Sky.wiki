@@ -21,7 +21,7 @@
 | 18 | Escaping The Ruins | 羽焰晨星 & 随风prodis | Gareth Cocker - Escaping The Ruins | 550 |
 | 20 | Twilight Journey | 苿 | 是沐晴呢 - 夜晚的宁静 | 750 |
 | 21 | I Took A Pill In Ibiza | Dju de la va | Mike Posner - I Took A Pill In Ibiza (Seeb Remix) | 2000 |
-| 22 | Cube | SrY-ABYSS | | 2000 |
+| 22 | Cube | SrY-ABYSS | [Rolling Sky] Cheetah Mobile Games - 几何 | 2000 |
 | 23 | Morning Light | Ariseform & Dju de la va | Tobu - Mesmerize | 750 |
 | 24 | Arctic | ttt & Dju de la va | ttt - The Arctic feat. Tatajuo | 750 |
 | 25 | Anniversary | ttt & Dju de la va | ttt - Faster Remix | 750 |
