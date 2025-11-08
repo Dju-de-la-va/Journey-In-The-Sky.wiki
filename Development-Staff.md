@@ -18,7 +18,7 @@ Dju de la va
 
 ## Technical Support
 
-FANGO, LZ Team, Peace Studio, Max冰焰, Zero_Lune89, ReDark Technology, Quardium, TeddyJi, 幻影の刄
+FANGO, ReDark Technology, LZ Team, Peace Studio, Max冰焰, Zero_Lune89, Quardium, TeddyJi, 幻影の刄
 
 
 
