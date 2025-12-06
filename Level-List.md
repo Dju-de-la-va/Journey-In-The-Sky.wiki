@@ -7,7 +7,7 @@
 | 5  | Nostalgia | NtyElias & GP0108 | Eric Matyas - Our Mountain 003 | 300 |
 | 6  | Moment Of Peace | Dju de la va | Olafur Arnalds - This Place Is A Shelter | 300 |
 | 7  | Eutopia | 鸢烨酱Sakuya | Yoohsic Roomz / Yooh - Eutopia | 300 |
-| 8  | Winter Of Doubt | Dju de la va | [Through The Fog] Boombit Games - Winter Of Doubt | 300 |
+| 8  | Winter Of Doubt | Dju de la va | Terry Devine-King & Tom Peters & Gavin Harrison - Introspective | 300 |
 | 9  | Sunrise | Dju de la va | Pedar B. Helland - Always | 300 |
 | 10  | The North | Tatajuo & BirdLine | BrunuhVille - Song of the North | 550 |
 | 11 | Ocean | 舞线Faded | Kan R. Gao - Finding Paradise - Trailer Theme | 550 |
