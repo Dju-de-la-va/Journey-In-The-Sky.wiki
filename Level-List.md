@@ -11,7 +11,7 @@
 | 9  | Sunrise | Dju de la va | Pedar B. Helland - Always | 300 |
 | 10  | The North | Tatajuo & BirdLine | BrunuhVille - Song of the North | 550 |
 | 11 | Ocean | 舞线Faded | Kan R. Gao - Finding Paradise - Trailer Theme | 550 |
-| 12 | Cloud | NtyElias & GP0108 | [Rolling Sky] Cheetah Mobile Games - 云 | 550 |
+| 12 | Cloud | NtyElias & GP0108 | [Rolling Sky] Zach Striefel - Cloud | 550 |
 | 13 | Discord Community | NtyElias & GP0108 | theo5970 - The Challenge | 550 |
 | 13 | The Poem | 苿 | 垃目- 诗笺 | 550 |
 | 14 | Lake Of Opportunity | Dju de la va | [Through The Fog] Boombit Games - Lake Of Opportunity | 550 |
@@ -39,7 +39,7 @@
 | 37 | Mystery | ttt & Dju de la va | Chronos - The Mystery | 1000 |
 | 38 | Trip Of The Dream | Tatajuo & BirdLine & Dju de la va | 吳金黛 Judu Wu - 最近的天堂 The Nearest Heaven | 1000 |
 | 39 | Different World | Dju de la va | Alan Walker - Different World feat. Sofia Carson, K-391 & CORSAK | 2000 |
-| 40 | Tranquil Settlement | Dju de la va | [Through The Fog] Boombit Games - Tranquil Settlement | 2000 |
+| 40 | Tranquil Settlement | Dju de la va | SoundGrenade - Gift Of Life (Love Piano) | 2000 |
 | 41 | Fantasy · Dream | Ariseform | satella - Reverie | 2000 |
 | 42 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | 2000 |
 | 43 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Free |
