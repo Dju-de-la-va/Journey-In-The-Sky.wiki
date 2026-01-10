@@ -21,7 +21,7 @@
 | 18 | Escaping The Ruins | 羽焰晨星 & 随风prodis | Gareth Cocker - Escaping The Ruins | 550 |
 | 20 | Twilight Journey | 苿 | 是沐晴呢 - 夜晚的宁静 | 750 |
 | 21 | I Took A Pill In Ibiza | Dju de la va | Mike Posner - I Took A Pill In Ibiza (Seeb Remix) | 2000 |
-| 22 | Cube | SrY-ABYSS | [Rolling Sky] Cheetah Mobile Games - 几何 | 2000 |
+| 22 | Cube | SrY-ABYSS | [Rolling Sky] Cheetah Mobile Games - 几何 | 750 |
 | 23 | Morning Light | Ariseform & Dju de la va | Tobu - Mesmerize | 750 |
 | 24 | Arctic | ttt & Dju de la va | ttt - The Arctic feat. Tatajuo | 750 |
 | 25 | Anniversary | ttt & Dju de la va | ttt - Faster Remix | 750 |
@@ -30,16 +30,17 @@
 | 28 | Rain II | Dju de la va | Brian Crain - Rain | 750 |
 | 29 | Earth Vein | Tatajuo | Mark Petrie - Premonition | 1000 |
 | 30 | Cosmos | ttt | [Dancing Ball World] Cheetah Mobile Games - Cosmos | 1000 |
-| 31 | Loneliness | 川滇綫 | 川滇綫 - Loneliness / 川滇綫 - Snow | 1000 |
-| 32 | Celestial Fantasy | Zero_Lune89 & NyanCat & 我叫狗东溪 | Ascetic - Loving But Lonely (Martian Remix) | 1000 |
-| 33 | The Destroyed City | Dju de la va | Dirk Reichardt - When The Light Comes | 1000 |
-| 34 | Visions Of Tragedy | Dju de la va | Luca Francini - Cinematic Tension Builder | 1000 |
-| 35 | Rainy Garden | Tatajuo | Tatajuo - 雨中花园 | 1000 |
-| 36 | Samurai | NtyElias & Dju de la va | [Dancing Line] Cheetah Mobile Games - The Samurai | 1000 |
-| 37 | Mystery | ttt & Dju de la va | Chronos - The Mystery | 1000 |
-| 38 | Trip Of The Dream | Tatajuo & BirdLine & Dju de la va | 吳金黛 Judu Wu - 最近的天堂 The Nearest Heaven | 1000 |
-| 39 | Different World | Dju de la va | Alan Walker - Different World feat. Sofia Carson, K-391 & CORSAK | 2000 |
-| 40 | Tranquil Settlement | Dju de la va | SoundGrenade - Gift Of Life (Love Piano) | 2000 |
-| 41 | Fantasy · Dream | Ariseform | satella - Reverie | 2000 |
-| 42 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | 2000 |
-| 43 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Free |
+| 31 | Sea World | HG1927 | [Rolling Sky] Team Somatone - Sea World | 2000 |
+| 32 | Loneliness | 川滇綫 | 川滇綫 - Loneliness / 川滇綫 - Snow | 1000 |
+| 33 | Celestial Fantasy | Zero_Lune89 & NyanCat & 我叫狗东溪 | Ascetic - Loving But Lonely (Martian Remix) | 1000 |
+| 34 | The Destroyed City | Dju de la va | Dirk Reichardt - When The Light Comes | 1000 |
+| 35 | Visions Of Tragedy | Dju de la va | Luca Francini - Cinematic Tension Builder | 1000 |
+| 36 | Rainy Garden | Tatajuo | Tatajuo - 雨中花园 | 1000 |
+| 37 | Samurai | NtyElias & Dju de la va | [Dancing Line] Cheetah Mobile Games - The Samurai | 1000 |
+| 38 | Mystery | ttt & Dju de la va | Chronos - The Mystery | 1000 |
+| 39 | Trip Of The Dream | Tatajuo & BirdLine & Dju de la va | 吳金黛 Judu Wu - 最近的天堂 The Nearest Heaven | 1000 |
+| 40 | Different World | Dju de la va | Alan Walker - Different World feat. Sofia Carson, K-391 & CORSAK | 2000 |
+| 41 | Tranquil Settlement | Dju de la va | SoundGrenade - Gift Of Life (Love Piano) | 2000 |
+| 42 | Fantasy · Dream | Ariseform | satella - Reverie | 2000 |
+| 43 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | 2000 |
+| 44 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Free |
