@@ -16,6 +16,10 @@ First version: V1.0.0 4th September 2022 (04.09.2022)
 
 Latest version: v1.1.7 12th December 2025 (21.12.2025)
 
+## Pictures
+
+<img src="https://github.com/user-attachments/assets/37aa9e8e-5e4d-4060-bc97-a0c129751fb3" height="480" width="270"> <img src="https://github.com/user-attachments/assets/0ee6b93a-aecd-4610-a3ee-7bfcda610156" height="480" width="270"> <img src="https://github.com/user-attachments/assets/176d6b53-8bfe-4658-be66-92d4ea5f556d" height="480" width="270"> <img src="https://github.com/user-attachments/assets/25449c59-8db3-4f48-9605-13ec45b582e0" height="480" width="270">
+
 ## Follow Us
 
 [YouTube](https://youtube.com/@JITS_OC)
