@@ -24,7 +24,7 @@ FANGO, ReDark Technology, LZ Team, Peace Studio, Max冰焰, Zero_Lune89, Quardiu
 
 ## Partners
 
-TTW Studio, Lwtiky Studio, Wandering Studio
+TTW Studio, Lwtiky Studio, Abyss Studio, Wandering Studio
 
 ## Languages
 
