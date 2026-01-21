@@ -9,17 +9,18 @@
 | 7  | Eutopia | 鸢烨酱Sakuya | Yoohsic Roomz / Yooh - Eutopia | 300 |
 | 8  | Winter Of Doubt | Dju de la va | Terry Devine-King & Tom Peters & Gavin Harrison - Introspective | 300 |
 | 9  | Sunrise | Dju de la va | Pedar B. Helland - Always | 300 |
-| 10  | The North | Tatajuo & BirdLine | BrunuhVille - Song of the North | 550 |
-| 11 | Ocean | 舞线Faded | Kan R. Gao - Finding Paradise - Trailer Theme | 550 |
+| 10  | The North | Tatajuo & BirdLine | BrunuhVille - Song of the North | 300 |
+| 11 | Ocean | 舞线Faded | Kan R. Gao - Finding Paradise - Trailer Theme | 300|
 | 12 | Cloud | NtyElias & GP0108 | [Rolling Sky] Zach Striefel - Cloud | 550 |
 | 13 | Discord Community | NtyElias & GP0108 | theo5970 - The Challenge | 550 |
+| 14 | Poetry Of Birds | CXY-辰 | 许司 - 鸟之诗 (长笛版) | 2000 |
 | 13 | The Poem | 苿 | 垃目- 诗笺 | 550 |
 | 14 | Lake Of Opportunity | Dju de la va | [Through The Fog] Boombit Games - Lake Of Opportunity | 550 |
 | 15 | Environment | 舞线Faded & Lwtiky Studio & Dju de la va | ttt - The Arctic feat. Tatajuo | 550 |
 | 16 | The End Remix | 蓝焰TheBlueFire & 苿 & FIRE CLOUD STUDIOS | TDX特仑苏 - The End (Remix) | 550 |
 | 17 | Land Of The Love | Dju de la va | Gibran Alcocer - Idea 10 | 550 |
 | 18 | Escaping The Ruins | 羽焰晨星 & 随风prodis | Gareth Cocker - Escaping The Ruins | 550 |
-| 20 | Twilight Journey | 苿 | 是沐晴呢 - 夜晚的宁静 | 750 |
+| 20 | Twilight Journey | 苿 | 是沐晴呢 - 夜晚的宁静 | 550 |
 | 21 | I Took A Pill In Ibiza | Dju de la va | Mike Posner - I Took A Pill In Ibiza (Seeb Remix) | 2000 |
 | 22 | Cube | SrY-ABYSS | [Rolling Sky] Cheetah Mobile Games - 几何 | 750 |
 | 23 | Morning Light | Ariseform & Dju de la va | Tobu - Mesmerize | 750 |
@@ -28,9 +29,9 @@
 | 26 | Detroit - The OPENING | Max冰焰 & Dju de la va | Detroit: Become Human - Opening Theme | 750 |
 | 27 | World | 裴豐富 & Dju de la va | 灵空GTech - 皇家萌卫 纯音乐 | 750 |
 | 28 | Rain II | Dju de la va | Brian Crain - Rain | 750 |
-| 29 | Earth Vein | Tatajuo | Mark Petrie - Premonition | 1000 |
-| 30 | Cosmos | ttt | [Dancing Ball World] Cheetah Mobile Games - Cosmos | 1000 |
-| 31 | Sea World | HG1927 | [Rolling Sky] Team Somatone - Sea World | 2000 |
+| 29 | Earth Vein | Tatajuo | Mark Petrie - Premonition | 750|
+| 30 | Cosmos | ttt | [Dancing Ball World] Cheetah Mobile Games - Cosmos | 750|
+| 31 | Sea World | HG1927 | [Rolling Sky] Team Somatone - Sea World | 1000 |
 | 32 | Loneliness | 川滇綫 | 川滇綫 - Loneliness / 川滇綫 - Snow | 1000 |
 | 33 | Celestial Fantasy | Zero_Lune89 & NyanCat & 我叫狗东溪 | Ascetic - Loving But Lonely (Martian Remix) | 1000 |
 | 34 | The Destroyed City | Dju de la va | Dirk Reichardt - When The Light Comes | 1000 |
