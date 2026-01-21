@@ -1,10 +1,10 @@
-###Copyright Notice
+## Copyright Notice
 
 The copyright of the music that used in the game belong to their copyright owners
 
 This game is a fanmade of "Dancing Line". The original game copyright belongs to MINIMAX
 
-###Commerciality
+## Commerciality
 
 This game is non-commercial product and wasn't made for any kind of monetary profit
 
