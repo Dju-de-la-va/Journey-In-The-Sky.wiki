@@ -2,7 +2,7 @@
 
 ## Introduction
 
-__Journey In The Sky its Dancing Line Fanmade Game, developed by JITS Studio. Explore every levels of this game, follow the rhythm and avoid the obstacles, unless reaching to the end, using music.__
+_Journey In The Sky its Dancing Line Fanmade Game, developed by JITS Studio. Explore every levels of this game, follow the rhythm and avoid the obstacles, unless reaching to the end, using music._
 
 Journey In The Sky includes 45 levels. All of them have their own story, and with each level reaches difficulty.
 
