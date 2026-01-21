@@ -17,7 +17,13 @@ First version: V1.0.0 4th September 2022 (04.09.2022)
 Latest version: v1.1.7 12th December 2025 (21.12.2025)
 
 ## Pictures
-<img src="https://github.com/user-attachments/assets/b21d63d5-ba5b-40ab-9647-84fd454a8966" height="270" width="480"> <img src="https://github.com/user-attachments/assets/160ae49c-0753-4695-907e-7833466302ed" height="270" width="480"> <img src="https://github.com/user-attachments/assets/f749b8bf-9788-4c3e-8427-d1a998d458e4" height="270" width="480"> <img src="https://github.com/user-attachments/assets/1d713833-178f-426c-837c-e44fa99b8ad5" height="270" width="480">
+<img src="https://github.com/user-attachments/assets/b21d63d5-ba5b-40ab-9647-84fd454a8966" height="270" width="480">
+
+<img src="https://github.com/user-attachments/assets/160ae49c-0753-4695-907e-7833466302ed" height="270" width="480">
+
+<img src="https://github.com/user-attachments/assets/f749b8bf-9788-4c3e-8427-d1a998d458e4" height="270" width="480">
+
+<img src="https://github.com/user-attachments/assets/1d713833-178f-426c-837c-e44fa99b8ad5" height="270" width="480">
 
 ## Follow Us
 
