@@ -4,7 +4,7 @@
 
 Journey In The Sky its Dancing Line Fanmade Game, developed by JITS Studio. Explore every levels of this game, follow the rhythm and avoid the obstacles, unless reaching to the end, using music.
 
-Journey In The Sky includes 44 levels. All of them have their own story, and with each level reaches difficulty.
+Journey In The Sky includes 45 levels. All of them have their own story, and with each level reaches difficulty.
 
 ## Game Icon
 
@@ -14,7 +14,7 @@ Journey In The Sky includes 44 levels. All of them have their own story, and wit
 
 First version: V1.0.0 4th September 2022 (04.09.2022)
 
-Latest version: v1.1.7 12th December 2025 (21.12.2025)
+Latest version: v1.1.8 12th December 2025 (24.01.2026)
 
 ## Pictures
 <img src="https://github.com/user-attachments/assets/b21d63d5-ba5b-40ab-9647-84fd454a8966" height="270" width="480">
