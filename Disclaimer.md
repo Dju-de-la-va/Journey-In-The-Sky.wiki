@@ -1,3 +1,6 @@
+## DLRS GAS Login System
+
+JITS Studio cooperate with Phantom Cube Studio, which developes DL RS Community Official Website 
 ## Copyright Notice
 
 The copyright of the music that used in the game belong to their copyright owners
