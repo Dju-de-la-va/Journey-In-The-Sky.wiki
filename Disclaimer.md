@@ -1,6 +1,7 @@
 ## DLRS GAS Login System
 
-JITS Studio cooperate with Phantom Cube Studio, which developes DL RS Community Official Website 
+JITS Studio cooperate with TBOTP, who is developing [DL RS Community Official Website ](https://chinadlrs.com/). For loggining in Journey In The Sky you need to register on [DL RS Community Official Website ](https://chinadlrs.com/register/) first.
+
 ## Copyright Notice
 
 The copyright of the music that used in the game belong to their copyright owners
