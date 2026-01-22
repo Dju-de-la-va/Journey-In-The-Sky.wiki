@@ -13,3 +13,7 @@ This game is a fanmade of "Dancing Line". The original game copyright belongs to
 This game is non-commercial product and wasn't made for any kind of monetary profit
 
 <ins>****REMEMBER:****</ins> If you decide to publish this game on any platform or site and get any form of monetary profit from this, you are responsible for all negative consequences and copyright disputes arising from such actions. All members of JITS Studio won't be responsible for this.
+
+### Third party websites and platforms
+
+Beside the Discord and QQ Journey In The Skyy is published on [DL RS Community Official Website ](https://chinadlrs.com/) and on [TapTap](https://m.taptap.io/app/journey-in-the-sky-33561168). Other platforms where our game is published are piracy.
