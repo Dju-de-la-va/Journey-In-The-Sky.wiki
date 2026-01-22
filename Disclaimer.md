@@ -16,4 +16,4 @@ This game is non-commercial product and wasn't made for any kind of monetary pro
 
 ### Third Party Websites and Platforms
 
-Beside the Discord and QQ Journey In The Skyy is published on [DL RS Community Official Website ](https://chinadlrs.com/) and on [TapTap](https://m.taptap.io/app/journey-in-the-sky-33561168). Other platforms and websites where our game is published are piracy.
+Beside the Discord and QQ Journey In The Sky is published on [DL RS Community Official Website ](https://chinadlrs.com/) and on [TapTap](https://m.taptap.io/app/journey-in-the-sky-33561168). Other platforms and websites where our game is published are piracy.
