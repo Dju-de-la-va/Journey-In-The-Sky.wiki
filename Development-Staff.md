@@ -6,7 +6,7 @@ Dju de la va, Marios1Gr
 
 ## Levels Creators
 
-Dju de la va, ttt, Tatajuo, BirdLine, NtyElias, GP0108, 鸢烨酱Sakuya, Max冰焰, Assassin, Li Ga Yb, Loxfullsece_芙, 蓝焰TheBlueFire, TigerCat, JimTsai, 羽焰晨星, 随风prodis, 舞线Faded, Lwtiky, Zero_Lune89, NyanCat, 我叫狗东溪, Ariseform, 川滇綫, SrY-ABYSS
+Dju de la va, ttt, Tatajuo, BirdLine, NtyElias, GP0108, 裴豐富, 鸢烨酱Sakuya, Max冰焰, Assassin, Li Ga Yb, Loxfullsece_芙, 蓝焰TheBlueFire, TigerCat, JimTsai, 羽焰晨星, 随风prodis, 舞线Faded, Lwtiky, Zero_Lune89, NyanCat, 我叫狗东溪, Ariseform, 川滇綫, SrY-ABYSS
 
 
 
@@ -18,7 +18,7 @@ Dju de la va
 
 ## Technical Support
 
-FANGO, ReDark Technology, LZ Team, Peace Studio, Max冰焰, Zero_Lune89, Quardium, 筱夕Sushi, 幻影の刄
+FANGO, ReDark Technology, 裴豐富, Peace Studio, Max冰焰, Zero_Lune89, Quardium, 筱夕Sushi, 幻影の刄
 
 
 
