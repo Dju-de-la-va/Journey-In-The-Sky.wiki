@@ -49,7 +49,7 @@ _Screenshot from the level Tranquil Settlement_
 
 [TapTap](https://www.taptap.io/app/33561168)
 
-[China DLRS](https://chinadlrs.com/app/?id=34)
+[DL RS Community Official Website](https://chinadlrs.com/app/?id=34)
 
 ## Histroy
 
