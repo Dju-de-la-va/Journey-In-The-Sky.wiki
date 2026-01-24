@@ -16,7 +16,8 @@ First version: V1.0.0 4th September 2022 (04.09.2022)
 
 Latest version: v1.1.8 12th December 2025 (24.01.2026)
 
-## Pictures
+## Gallery
+
 <img src="https://github.com/user-attachments/assets/b21d63d5-ba5b-40ab-9647-84fd454a8966" height="270" width="480">
 
 _Screenshot from the level Starting_
@@ -36,6 +37,10 @@ _Screenshot from the level Poetry Of Birds_
 <img src="https://github.com/user-attachments/assets/f749b8bf-9788-4c3e-8427-d1a998d458e4" height="270" width="480">
 
 _Screenshot from the level Tranquil Settlement_
+
+<img src="https://github.com/user-attachments/assets/a6693929-432f-4289-b9fb-45f0de780fe9" height="270" width="480">
+
+_Screenshot from the level Samurai_
 
 ## Follow Us
 
