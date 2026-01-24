@@ -46,4 +46,10 @@
 | 44 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | 2000 |
 | 45 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Free |
 
-<img width="1920" height="1080" alt="Знімок екрана 2026-01-24 210904" src="https://github.com/user-attachments/assets/e86b63b0-3f73-49e6-be0c-4ecaae531edc" />
+<img src="https://github.com/user-attachments/assets/e86b63b0-3f73-49e6-be0c-4ecaae531edc" height="270" width="480">
+
+_Level Menu of the game_
+
+<img src="https://github.com/user-attachments/assets/e49ad052-397c-4765-afc1-4a6f9675da86" height="270" width="480">
+
+_Level List of the game_
