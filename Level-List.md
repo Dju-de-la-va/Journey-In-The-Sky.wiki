@@ -45,3 +45,5 @@
 | 43 | Fantasy · Dream | Ariseform | satella - Reverie | 2000 |
 | 44 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | 2000 |
 | 45 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Free |
+
+<img width="1920" height="1080" alt="Знімок екрана 2026-01-24 210904" src="https://github.com/user-attachments/assets/e86b63b0-3f73-49e6-be0c-4ecaae531edc" />
