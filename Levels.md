@@ -43,13 +43,14 @@ _Level List of the game_
 | 33 | Loneliness | 川滇綫 | 川滇綫 - Loneliness / 川滇綫 - Snow | 1000 |
 | 34 | Celestial Fantasy | Zero_Lune89 & NyanCat & 我叫狗东溪 | Ascetic - Loving But Lonely (Martian Remix) | 1000 |
 | 35 | The Destroyed City | Dju de la va | Dirk Reichardt - When The Light Comes | 1000 |
-| 36 | Visions Of Tragedy | Dju de la va | Luca Francini - Cinematic Tension Builder | 1000 |
-| 37 | Rainy Garden | Tatajuo | Tatajuo - 雨中花园 | 1000 |
-| 38 | Samurai | NtyElias & Dju de la va | [Dancing Line] Cheetah Mobile Games - The Samurai | 1000 |
-| 39 | Mystery | ttt & Dju de la va | Chronos - The Mystery | 1000 |
-| 40 | Trip Of The Dream | Tatajuo & BirdLine & Dju de la va | 吳金黛 Judu Wu - 最近的天堂 The Nearest Heaven | 1000 |
-| 41 | Different World | Dju de la va | Alan Walker - Different World feat. Sofia Carson, K-391 & CORSAK | 2000 |
-| 42 | Tranquil Settlement | Dju de la va | SoundGrenade - Gift Of Life (Love Piano) | 2000 |
-| 43 | Fantasy · Dream | Ariseform | satella - Reverie | 2000 |
-| 44 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | 2000 |
-| 45 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Free |
+| 36 | Visions Of Tragedy | Boombit Games & Dju de la va | Luca Francini - Cinematic Tension Builder | 1000 |
+| 37 | Garden | Li Ga Yb | Li Ga Yb - Garden | 2000 |
+| 38 | Rainy Garden | Tatajuo | Tatajuo - 雨中花园 | 1000 |
+| 39 | Samurai | NtyElias & Dju de la va | [Dancing Line] Cheetah Mobile Games - The Samurai | 1000 |
+| 40 | Mystery | ttt & Dju de la va | Chronos - The Mystery | 1000 |
+| 41 | Trip Of The Dream | Tatajuo & BirdLine & Dju de la va | 吳金黛 Judu Wu - 最近的天堂 The Nearest Heaven | 1000 |
+| 42 | Different World | Dju de la va | Alan Walker - Different World feat. Sofia Carson, K-391 & CORSAK | 2000 |
+| 43 | Tranquil Settlement | Dju de la va | SoundGrenade - Gift Of Life (Love Piano) | 2000 |
+| 44 | Fantasy · Dream | Ariseform | satella - Reverie | 2000 |
+| 45 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | 2000 |
+| 46 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Free |
