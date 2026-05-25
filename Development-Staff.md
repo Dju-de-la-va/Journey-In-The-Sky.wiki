@@ -36,4 +36,4 @@ TTW Studio, Lwtiky Studio, Abyss Studio, Wandering Studio
 | 裴豐富 & TVN & TopFinger & SplashTree1015 | Vietnamese 🇻🇳 |
 | Marios1Gr | Greek 🇬🇷 |
 | 鸢烨P_LTY & 杨哥我来了_Official | Chinese Simplified 🇨🇳 |
-JimTsai & Max冰焰 & 杨哥我来了_Official | Chinese Traditional 🇨🇳 |
+JimTsai & Max冰焰 & Neon | Chinese Traditional 🇨🇳 |
