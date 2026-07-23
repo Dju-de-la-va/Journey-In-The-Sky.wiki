@@ -36,13 +36,15 @@ _Screenshot from the level Poetry Of Birds_
 
 <img src="https://github.com/user-attachments/assets/f749b8bf-9788-4c3e-8427-d1a998d458e4" height="270" width="480">
 
-_Screenshot from the level Garden_
+_Screenshot from the level Poetry Of Birds_
 
 <img src="https://github.com/user-attachments/assets/f853f852-0f86-4a31-93aa-fafac7555142" height="270" width="480">
 
-_Screenshot from the level Celestial Fantasy_
+_Screenshot from the level Garden_
 
 <img src="https://github.com/user-attachments/assets/bf381977-c769-42c4-bd0d-38e0897142f2" height="270" width="480">
+
+_Screenshot from the level Celestial Fantasy_
 
 ## Follow Us
 
