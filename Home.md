@@ -40,7 +40,9 @@ _Screenshot from the level Garden_
 
 <img src="https://github.com/user-attachments/assets/f853f852-0f86-4a31-93aa-fafac7555142" height="270" width="480">
 
-_Screenshot from the level Samurai_
+_Screenshot from the level Celestial Fantasy_
+
+<img src="https://github.com/user-attachments/assets/bf381977-c769-42c4-bd0d-38e0897142f2" height="270" width="480">
 
 ## Follow Us
 
