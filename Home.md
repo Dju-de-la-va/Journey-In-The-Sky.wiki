@@ -4,17 +4,17 @@
 
 Journey In The Sky its Dancing Line Fanmade Game, developed by JITS Studio. Explore every levels of this game, follow the rhythm and avoid the obstacles, unless reaching to the end, using music.
 
-Journey In The Sky includes 45 levels. All of them have their own story, and with each level reaches difficulty.
+Journey In The Sky includes 47 levels. All of them have their own story, and with each level reaches difficulty.
 
 ## Game Icon
 
-<img src="https://github.com/user-attachments/assets/7ee904c0-e84a-449e-bb69-9bf8b91d8d8e" height="250" width="250">
+<img src="https://github.com/user-attachments/assets/c943ec35-0827-41af-9a95-d245e42c62ad" height="250" width="250">
 
 ## Version Information
 
 First version: V1.0.0 4th September 2022 (04.09.2022)
 
-Latest version: v1.1.8 12th December 2025 (24.01.2026)
+Latest version: v1.2.0 24th July 2025 (24.07.2026)
 
 ## Gallery
 
@@ -28,17 +28,17 @@ _Screenshot from the level Lake Of Opportunity_
 
 <img src="https://github.com/user-attachments/assets/1d713833-178f-426c-837c-e44fa99b8ad5" height="270" width="480">
 
-_Screenshot from the level Sunrise_
+_Screenshot from the level Thriller_
 
-<img src="https://github.com/user-attachments/assets/c979c364-5158-42d4-a999-3183ec36b175" height="270" width="480">
+<img src="https://github.com/user-attachments/assets/cccca477-c60b-4a92-9831-fd2fa9598f20" height="270" width="480">
 
 _Screenshot from the level Poetry Of Birds_
 
 <img src="https://github.com/user-attachments/assets/f749b8bf-9788-4c3e-8427-d1a998d458e4" height="270" width="480">
 
-_Screenshot from the level Tranquil Settlement_
+_Screenshot from the level Garden_
 
-<img src="https://github.com/user-attachments/assets/a6693929-432f-4289-b9fb-45f0de780fe9" height="270" width="480">
+<img src="https://github.com/user-attachments/assets/f853f852-0f86-4a31-93aa-fafac7555142" height="270" width="480">
 
 _Screenshot from the level Samurai_
 
