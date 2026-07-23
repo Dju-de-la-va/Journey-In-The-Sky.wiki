@@ -30,13 +30,13 @@ _Screenshot from the level Lake Of Opportunity_
 
 _Screenshot from the level Thriller_
 
+<img src="https://github.com/user-attachments/assets/c700efc3-315d-4c93-b103-28f971541459" height="270" width="480">
+
+_Screenshot from the level Poetry Of Birds_
+
 <img src="https://github.com/user-attachments/assets/cccca477-c60b-4a92-9831-fd2fa9598f20" height="270" width="480">
 
-_Screenshot from the level Poetry Of Birds_
-
-<img src="https://github.com/user-attachments/assets/f749b8bf-9788-4c3e-8427-d1a998d458e4" height="270" width="480">
-
-_Screenshot from the level Poetry Of Birds_
+_Screenshot from the level Thriller_
 
 <img src="https://github.com/user-attachments/assets/f853f852-0f86-4a31-93aa-fafac7555142" height="270" width="480">
 
