@@ -21,6 +21,10 @@ Dju de la va
 FANGO, ReDark Technology, 裴豐富, Peace Studio, Max冰焰, Zero_Lune89, Quardium, 筱夕Sushi, 幻影の刄
 
 
+## DLRS GAS Implementation Team
+
+幻影の刄, BluesDawn, Dju de la va
+
 
 ## Partners
 
