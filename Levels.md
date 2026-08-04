@@ -1,10 +1,12 @@
+## Gallery
+
 <img src="https://github.com/user-attachments/assets/cb4b08e7-3c9d-4c3d-9ee4-efce8ff246ba" height="270" width="480">
 
 _Level Menu of the game_
 
 <img src="https://github.com/user-attachments/assets/7a3f493b-3967-4f95-ae44-067b28d72560" height="270" width="480">
 
-_Level List of the game_
+## Level List of the game
 
 | ****Level Number**** | ****Level Name**** | ****Level Author**** | ****Level Soundtrack**** | ****Duration**** | ****Price (Coins)**** |
 | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -56,8 +58,9 @@ _Level List of the game_
 | 46 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | Long | 2000 |
 | 47 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Short | Free |
 
-_Types of Level's Duration_
+## Level Durations
 
+| :-: | :-: |
 | Short | < 40 sec. |
 | Medium | > 40 sec. < 100 sec. |
 | Long | > 100 sec. < 160 sec. |
