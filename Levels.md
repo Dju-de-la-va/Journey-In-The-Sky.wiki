@@ -6,6 +6,15 @@ _Level Menu of the game_
 
 <img src="https://github.com/user-attachments/assets/7a3f493b-3967-4f95-ae44-067b28d72560" height="270" width="480">
 
+## Level Durations
+
+| ****Category**** | ****Duration**** |
+| :-: | :-: |
+| Short | < 40 sec. |
+| Medium | ≥ 40 sec. < 100 sec. |
+| Long | ≥ 100 sec. < 160 sec. |
+| Extra Long | ≥ 160 sec. |
+
 ## Level List of the game
 
 | ****Level Number**** | ****Level Name**** | ****Level Author**** | ****Level Soundtrack**** | ****Duration**** | ****Price (Coins)**** |
@@ -57,13 +66,3 @@ _Level Menu of the game_
 | 45 | Fantasy · Dream | Ariseform | satella - Reverie | Extra Long | 2000 |
 | 46 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | Long | 2000 |
 | 47 | Coming Soon | Dju de la va | Lee Pomeroy & David Michael - While The City Sleeps | Short | Free |
-
-## Level Durations
-
-
-| ****Category**** | ****Duration**** |
-| :-: | :-: |
-| Short | < 40 sec. |
-| Medium | ≥ 40 sec. < 100 sec. |
-| Long | ≥ 100 sec. < 160 sec. |
-| Extra Long | ≥ 160 sec. |
