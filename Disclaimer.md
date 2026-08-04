@@ -12,7 +12,7 @@ This game is a fanmade of "Dancing Line". The original game copyright belongs to
 
 This game is non-commercial fanmade product and wasn't made for getting any kind of monetary profit
 
-<ins>****REMEMBER:****</ins> This game is a non-commercial fan project and is not intended for monetary profit. If any third party publishes, distributes, sells, monetizes, or otherwise uses this game for commercial purposes without authorization, JITS Studio and its members are not responsible for any consequences, claims, damages, or disputes arising from such unauthorized use. The responsibility for such actions lies solely with the person or organization undertaking them.
+<ins>****REMEMBER:****</ins> If any third party publishes, distributes, sells, monetizes, or otherwise uses this game for commercial purposes without authorization, JITS Studio and its members are not responsible for any consequences, claims, damages, or disputes arising from such unauthorized use. The responsibility for such actions lies solely with the person or organization undertaking them.
 
 ## Third Party Websites and Platforms
 
