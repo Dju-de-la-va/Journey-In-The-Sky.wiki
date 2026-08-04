@@ -58,7 +58,7 @@ _Level Menu of the game_
 | 37 | Visions Of Tragedy | Boombit Games & Dju de la va | Luca Francini - Cinematic Tension Builder | Long | 1000 |
 | 38 | Garden | Li Ga Yb | Li Ga Yb - Garden | Long | 1000 |
 | 39 | Rainy Garden | Tatajuo | Tatajuo - 雨中花园 | Medium | 1000 |
-| 40 | Samurai | NtyElias & Dju de la va | [Dancing Line] Cheetah Mobile Games - The Samurai | Long | 1000 |
+| 40 | Samurai | NtyElias & Dju de la va | [Dancing Line] Maek - The Samurai | Long | 1000 |
 | 41 | Mystery | ttt & Dju de la va | Chronos - The Mystery | Long | 1000 |
 | 42 | Trip Of The Dream | Tatajuo & BirdLine & Dju de la va | 吳金黛 Judu Wu - 最近的天堂 The Nearest Heaven | Extra Long | 1000 |
 | 43 | Tranquil Settlement | Dju de la va | SoundGrenade - Gift Of Life (Love Piano) | Long | c2000 |
