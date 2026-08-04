@@ -60,7 +60,10 @@ _Level Menu of the game_
 
 ## Level Durations
 
-| Short  | < 40 sec. |
-| Medium | > 40 sec. < 100 sec.  |
-| Long   | > 100 sec. < 160 sec. |
-| Extra Long | > 160 sec. |
+
+| ****Category**** | ****Duration**** |
+| :-: | :-: |
+| Short | < 40 sec. |
+| Medium | ≥ 40 sec. < 100 sec. |
+| Long | ≥ 100 sec. < 160 sec. |
+| Extra Long | ≥ 160 sec. |
