@@ -56,9 +56,9 @@ _Level List of the game_
 | 46 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | Long | 2000 |
 | 47 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Short | Free |
 
-Level Durations
+_Types of Level's Duration_
 
-Short: < 40 sec.
-Medium: > 40 sec. < 100 sec.
-Long: > 100 sec. < 160 sec.
-Extra Long: > 160 sec.
+| Short | < 40 sec. |
+| Medium | > 40 sec. < 100 sec. |
+| Long | > 100 sec. < 160 sec. |
+| Extra Long | > 160 sec. |
