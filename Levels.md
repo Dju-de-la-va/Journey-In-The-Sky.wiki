@@ -19,7 +19,7 @@ _Level Menu of the game_
 | 7  | Eutopia | 鸢烨酱Sakuya | Yoohsic Roomz / Yooh - Eutopia | Extra Logn | 300 |
 | 8  | Winter Of Doubt | Dju de la va | Terry Devine-King & Tom Peters & Gavin Harrison - Introspective | Extra Long | 300 |
 | 9  | Sunrise | Dju de la va | Pedar B. Helland - Always | Medium | 300 |
-| 10  | The North | Tatajuo & BirdLine | BrunuhVille - Song of the North | Medium | 300 |
+| 10 | The North | Tatajuo & BirdLine | BrunuhVille - Song of the North | Medium | 300 |
 | 11 | Ocean | 舞线Faded | Kan R. Gao - Finding Paradise - Trailer Theme | Medium | 300 |
 | 12 | Cloud | NtyElias & GP0108 | [Rolling Sky] Zach Striefel - Cloud | Medium | 300|
 | 13 | Discord Community | NtyElias & GP0108 | theo5970 - The Challenge | Medium | 550 |
@@ -60,8 +60,7 @@ _Level Menu of the game_
 
 ## Level Durations
 
-| :-: | :-: |
-| Short | < 40 sec. |
-| Medium | > 40 sec. < 100 sec. |
-| Long | > 100 sec. < 160 sec. |
+| Short  | < 40 sec. |
+| Medium | > 40 sec. < 100 sec.  |
+| Long   | > 100 sec. < 160 sec. |
 | Extra Long | > 160 sec. |
