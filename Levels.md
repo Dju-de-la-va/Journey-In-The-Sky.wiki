@@ -25,7 +25,7 @@ _Level Menu of the game_
 | 13 | Discord Community | NtyElias & GP0108 | theo5970 - The Challenge | Medium | 550 |
 | 14 | Poetry Of Birds | CXY-辰 | 许司 - 鸟之诗 (长笛版) | Long | 2000 |
 | 15 | The Poem | 苿 | 垃目- 诗笺 | Long | 550 |
-| 16 | Lake Of Opportunity | Dju de la va | [Through The Fog] Boombit Games - Lake Of Opportunity | Extra Long | 550 |
+| 16 | Lake Of Opportunity | Dju de la va | Dan Skinner & Adam Skinner - Reunited Again | Extra Long | 550 |
 | 17 | Environment | 舞线Faded & Lwtiky Studio & Dju de la va | CMJ - 山海不可平 | Long | 550 |
 | 18 | The End Remix | 蓝焰TheBlueFire & Loxfullsece_芙 & TigerCat & JimTsai | TDX特仑苏 - The End (Remix) | Long | 550 |
 | 19 | Land Of The Love | Dju de la va | Gibran Alcocer - Idea 10 | Long | 550 |
@@ -56,7 +56,7 @@ _Level Menu of the game_
 | 44 | Different World | Dju de la va | Alan Walker - Different World feat. Sofia Carson, K-391 & CORSAK | Extra Long | 2000 |
 | 45 | Fantasy · Dream | Ariseform | satella - Reverie | Extra Long | 2000 |
 | 46 | Antarctica | Li Ga Yb | Li Ga Yb - Antarctica | Long | 2000 |
-| 47 | Coming Soon | Dju de la va | [Dancing Line] Cheetah Mobile Games - Coming Soon | Short | Free |
+| 47 | Coming Soon | Dju de la va | Lee Pomeroy & David Michael - While The City Sleeps | Short | Free |
 
 ## Level Durations
 
