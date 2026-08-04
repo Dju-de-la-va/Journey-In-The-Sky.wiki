@@ -27,7 +27,7 @@ _Level Menu of the game_
 | 15 | The Poem | 苿 | 垃目- 诗笺 | Long | 550 |
 | 16 | Lake Of Opportunity | Dju de la va | [Through The Fog] Boombit Games - Lake Of Opportunity | Extra Long | 550 |
 | 17 | Environment | 舞线Faded & Lwtiky Studio & Dju de la va | CMJ - 山海不可平 | Long | 550 |
-| 18 | The End Remix | 蓝焰TheBlueFire & 苿 & FIRE CLOUD STUDIOS | TDX特仑苏 - The End (Remix) | Long | 550 |
+| 18 | The End Remix | 蓝焰TheBlueFire & Loxfullsece_芙 & TigerCat & JimTsai | TDX特仑苏 - The End (Remix) | Long | 550 |
 | 19 | Land Of The Love | Dju de la va | Gibran Alcocer - Idea 10 | Long | 550 |
 | 20 | Thriller | Dju de la va | Soundridemusic - Dark Water | Medium | 2000 |
 | 21 | Escaping The Ruins | 羽焰晨星 & 随风prodis | Gareth Cocker - Escaping The Ruins | Long | 550 |
