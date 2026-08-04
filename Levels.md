@@ -42,9 +42,9 @@ _Level List of the game_
 | 32 | Cosmos | ttt | [Dancing Ball World] Cheetah Mobile Games - Cosmos | Long | 750|
 | 33 | Sea World | HG1927 | [Rolling Sky] Team Somatone - Sea World | Long | 750 |
 | 34 | Loneliness | 川滇綫 | 川滇綫 - Loneliness / 川滇綫 - Snow | Extra Long | 1000 |
-| 35 | Celestial Fantasy | Zero_Lune89 & NyanCat & 我叫狗东溪 | Extra Long | Ascetic - Loving But Lonely (Martian Remix) | 1000 |
-| 36 | The Destroyed City | Dju de la va | Long | [Kokowääh 2] Dirk Reichardt - When The Light Comes | 1000 |
-| 37 | Visions Of Tragedy | Boombit Games & Dju de la va | Long | Luca Francini - Cinematic Tension Builder | 1000 |
+| 35 | Celestial Fantasy | Zero_Lune89 & NyanCat & 我叫狗东溪 | Ascetic - Loving But Lonely (Martian Remix) |  Extra Long | 1000 |
+| 36 | The Destroyed City | Dju de la va | [Kokowääh 2] Dirk Reichardt - When The Light Comes | Long | 1000 |
+| 37 | Visions Of Tragedy | Boombit Games & Dju de la va | Luca Francini - Cinematic Tension Builder | Long | 1000 |
 | 38 | Garden | Li Ga Yb | Li Ga Yb - Garden | Long | 1000 |
 | 39 | Rainy Garden | Tatajuo | Tatajuo - 雨中花园 | Medium | 1000 |
 | 40 | Samurai | NtyElias & Dju de la va | [Dancing Line] Cheetah Mobile Games - The Samurai | Long | 1000 |
