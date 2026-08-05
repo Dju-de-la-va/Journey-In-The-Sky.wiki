@@ -1,6 +1,6 @@
 ## DLRS GAS Login System
 
-JITS Studio cooperate with TBOTP, the manager of [DL RS Community Official Website ](https://chinadlrs.com/). For loggining in Journey In The Sky you need to register on [DL RS Community Official Website ](https://gas.chinadlrs.com/register) first.
+JITS Studio cooperate with 幻影の刄, the manager of [DL RS Community Official Website ](https://chinadlrs.com/). For loggining in Journey In The Sky you need to register on [DL RS Community Official Website ](https://gas.chinadlrs.com/register) first.
 
 ## Copyright Notice
 
