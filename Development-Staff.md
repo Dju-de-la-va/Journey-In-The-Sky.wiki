@@ -18,8 +18,11 @@ Dju de la va
 
 ## Technical Support
 
-FANGO, ReDark Technology, 裴豐富, Peace Studio, Max冰焰, Zero_Lune89, Quardium, 筱夕Sushi, 幻影の刄
+FANGO, ReDark Technology, 裴豐富, Peace Studio, Max冰焰
 
+## iOS Addapting Team
+
+TeddyJi, 筱夕Sushi
 
 ## DLRS GAS Implementation Team
 
