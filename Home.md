@@ -22,9 +22,9 @@ Latest version: v1.2.0 24th July 2025 (24.07.2026)
 
 _Screenshot from the level Starting_
 
-<img src="https://github.com/user-attachments/assets/160ae49c-0753-4695-907e-7833466302ed" height="270" width="480">
+<img src="https://github.com/user-attachments/assets/6f3bd613-314f-4978-b161-aead7c04fb1b" height="270" width="480">
 
-_Screenshot from the level Lake Of Opportunity_
+_Screenshot from the level Rainy Garden_
 
 <img src="https://github.com/user-attachments/assets/1d713833-178f-426c-837c-e44fa99b8ad5" height="270" width="480">
 
@@ -41,6 +41,10 @@ _Screenshot from the level Thriller_
 <img src="https://github.com/user-attachments/assets/f853f852-0f86-4a31-93aa-fafac7555142" height="270" width="480">
 
 _Screenshot from the level Garden_
+
+<img src="https://github.com/user-attachments/assets/502349f6-721e-4f40-ac49-5b508d15ef2b" height="270" width="480">
+
+_Screenshot from the level Samurai_
 
 <img src="https://github.com/user-attachments/assets/bf381977-c769-42c4-bd0d-38e0897142f2" height="270" width="480">
 
