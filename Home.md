@@ -24,11 +24,7 @@ _Screenshot from the level Starting_
 
 <img src="https://github.com/user-attachments/assets/6f3bd613-314f-4978-b161-aead7c04fb1b" height="270" width="480">
 
-_Screenshot from the level Rainy Garden_
-
-<img src="https://github.com/user-attachments/assets/1d713833-178f-426c-837c-e44fa99b8ad5" height="270" width="480">
-
-_Screenshot from the level Thriller_
+_Screenshot from the level Rainy Garden__
 
 <img src="https://github.com/user-attachments/assets/38ed0835-d793-4d7e-9059-e59fed03a76f" height="270" width="480">
 
