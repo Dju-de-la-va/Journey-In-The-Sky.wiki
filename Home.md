@@ -30,9 +30,9 @@ _Screenshot from the level Lake Of Opportunity_
 
 _Screenshot from the level Thriller_
 
-<img src="https://github.com/user-attachments/assets/c700efc3-315d-4c93-b103-28f971541459" height="270" width="480">
+<img src="https://github.com/user-attachments/assets/38ed0835-d793-4d7e-9059-e59fed03a76f" height="270" width="480">
 
-_Screenshot from the level Poetry Of Birds_
+_Screenshot from the level Different World_
 
 <img src="https://github.com/user-attachments/assets/cccca477-c60b-4a92-9831-fd2fa9598f20" height="270" width="480">
 
