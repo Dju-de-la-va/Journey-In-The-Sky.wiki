@@ -8,7 +8,7 @@ Journey In The Sky includes 47 levels. All of them have their own story, and wit
 
 ## Game Icon
 
-<img src="https://github.com/user-attachments/assets/c943ec35-0827-41af-9a95-d245e42c62ad" height="250" width="250">
+<img src="https://github.com/user-attachments/assets/adae9b0a-fdd6-478f-817d-927675b8ecf5" height="250" width="250">
 
 ## Version Information
 
