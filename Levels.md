@@ -1,10 +1,8 @@
 ## Gallery
 
-<img src="https://github.com/user-attachments/assets/cb4b08e7-3c9d-4c3d-9ee4-efce8ff246ba" height="270" width="480">
+<img src="https://github.com/user-attachments/assets/b6bf25f5-96b2-4bb6-bd40-a09cc16bb675" height="270" width="480">
 
-_Level Menu of the game_
-
-<img src="https://github.com/user-attachments/assets/7a3f493b-3967-4f95-ae44-067b28d72560" height="270" width="480">
+<img src="https://github.com/user-attachments/assets/a9b8d805-8058-4160-a519-f8c1992bc5ba" height="270" width="480">
 
 ## Level Durations
 
