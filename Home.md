@@ -38,7 +38,7 @@ _Screenshot from the level Thriller_
 
 _Screenshot from the level Garden_
 
-<img src="https://github.com/user-attachments/assets/502349f6-721e-4f40-ac49-5b508d15ef2b" height="270" width="480">
+<img src="https://github.com/user-attachments/assets/3945d3b7-9482-4880-838f-34ecd9845d47" height="270" width="480">
 
 _Screenshot from the level Samurai_
 
