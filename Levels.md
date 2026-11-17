@@ -1,8 +1,8 @@
 ## Gallery
 
-<img src="https://github.com/user-attachments/assets/b6bf25f5-96b2-4bb6-bd40-a09cc16bb675" height="270" width="480">
+<img src="https://github.com/user-attachments/assets/7cf76453-91e9-4fa9-aba2-00e8cbf69373" height="270" width="480">
 
-<img src="https://github.com/user-attachments/assets/a9b8d805-8058-4160-a519-f8c1992bc5ba" height="270" width="480">
+<img src="https://github.com/user-attachments/assets/59c2857a-e400-40db-8cff-7136048f65a2" height="270" width="480">
 
 ## Level Durations
 
